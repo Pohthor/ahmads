@@ -1,40 +1,37 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url>
-    <loc>https://ahmads.art/</loc>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://ahmads.art/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://ahmads.art/en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmads.art/"/>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://ahmads.art/en/</loc>
-    <xhtml:link rel="alternate" hreflang="ar" href="https://ahmads.art/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://ahmads.art/en/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://ahmads.art/"/>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-  <url><loc>https://ahmads.art/ads/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://ahmads.art/card/</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://ahmads.art/odda/</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://ahmads.art/odda/arabic-color-palette/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://ahmads.art/odda/extract-colors-from-image/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://ahmads.art/odda/gradient-generator/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://ahmads.art/odda/contrast-checker/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://ahmads.art/odda/islamic-pattern-generator/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://ahmads.art/odda/square-kufic-generator/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://ahmads.art/odda/arabic-fonts-preview/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://ahmads.art/odda/arabic-lorem-ipsum/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://ahmads.art/odda/arabic-text-cleaner/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://ahmads.art/odda/character-counter/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://ahmads.art/odda/social-media-resizer/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://ahmads.art/odda/image-compressor/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://ahmads.art/odda/qr-code-generator/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://ahmads.art/odda/freelance-pricing-calculator/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://ahmads.art/odda/adobe-scripts/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://ahmads.art/odda/bio-card-maker/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
-  <url><loc>https://ahmads.art/odda/css-shadow-generator/</loc><changefreq>monthly</changefreq><priority>0.7</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>https://ahmads.art/</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://ahmads.art/work/attar.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://ahmads.art/work/cestals.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://ahmads.art/work/chola.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://ahmads.art/work/dallah.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://ahmads.art/work/hala.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://ahmads.art/work/jadal.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://ahmads.art/work/juthoor.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://ahmads.art/work/mooolkk.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://ahmads.art/work/nasaq.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://ahmads.art/work/one-call.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://ahmads.art/work/sakrum.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://ahmads.art/work/sikka.html</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://ahmads.art/juthoor/</loc><lastmod>2026-12-25</lastmod></url>
+<url><loc>https://ahmads.art/ads/</loc></url>
+<url><loc>https://ahmads.art/card/</loc></url>
+<url><loc>https://ahmads.art/odda/</loc></url>
+<url><loc>https://ahmads.art/odda/arabic-color-palette/</loc></url>
+<url><loc>https://ahmads.art/odda/extract-colors-from-image/</loc></url>
+<url><loc>https://ahmads.art/odda/gradient-generator/</loc></url>
+<url><loc>https://ahmads.art/odda/contrast-checker/</loc></url>
+<url><loc>https://ahmads.art/odda/islamic-pattern-generator/</loc></url>
+<url><loc>https://ahmads.art/odda/square-kufic-generator/</loc></url>
+<url><loc>https://ahmads.art/odda/arabic-fonts-preview/</loc></url>
+<url><loc>https://ahmads.art/odda/arabic-lorem-ipsum/</loc></url>
+<url><loc>https://ahmads.art/odda/arabic-text-cleaner/</loc></url>
+<url><loc>https://ahmads.art/odda/character-counter/</loc></url>
+<url><loc>https://ahmads.art/odda/social-media-resizer/</loc></url>
+<url><loc>https://ahmads.art/odda/image-compressor/</loc></url>
+<url><loc>https://ahmads.art/odda/qr-code-generator/</loc></url>
+<url><loc>https://ahmads.art/odda/freelance-pricing-calculator/</loc></url>
+<url><loc>https://ahmads.art/odda/adobe-scripts/</loc></url>
+<url><loc>https://ahmads.art/odda/bio-card-maker/</loc></url>
+<url><loc>https://ahmads.art/odda/css-shadow-generator/</loc></url>
 </urlset>
