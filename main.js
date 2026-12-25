@@ -1,3 +1,5 @@
+// clean address: a link kept from before loses the name of its file
+if (location.hostname === 'ahmads.art') { const p = location.pathname.replace(/index\.html$/, '').replace(/\.html$/, ''); if (p !== location.pathname) history.replaceState(history.state, '', p + location.search + location.hash); }
 // the row of works opens under the mouse or the keyboard; on a phone it is simply swiped
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const row = $$('.shelf li:not(.slot)');
