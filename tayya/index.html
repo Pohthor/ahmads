@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>طيّة | خط يُطوى</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="طيّة: خط عربي ولاتيني، كل حرف فيه شريط ورق واحد وكل زاوية ثنية. اكتب كلمة وشاهدها تنطوي.">
+<link rel="canonical" href="https://ahmads.art/tayya/"><meta property="og:type" content="website"><meta property="og:locale" content="ar_SA"><meta property="og:site_name" content="أحمد صطوف"><meta property="og:title" content="طيّة | خط يُطوى"><meta property="og:description" content="طيّة: خط عربي ولاتيني، كل حرف فيه شريط ورق واحد وكل زاوية ثنية. اكتب كلمة وشاهدها تنطوي."><meta property="og:url" content="https://ahmads.art/tayya/"><meta property="og:image" content="https://ahmads.art/tayya/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<style>
+@font-face{font-family:Tayya;src:url(fonts/Tayya-Variable.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:TayyaPaper;src:url(fonts/TayyaPaper.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Plex;src:url(fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+0600-06FF,U+200C-200F,U+FB50-FEFC}
+@font-face{font-family:Plex;src:url(fonts/ibm-plex-sans-arabic-arabic-600-normal.woff2) format("woff2");font-weight:600;font-display:swap;unicode-range:U+0600-06FF,U+200C-200F,U+FB50-FEFC}
+@font-face{font-family:Plex;src:url(fonts/ibm-plex-sans-arabic-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+0-FF,U+2000-206F,U+2190-2193}
+@font-face{font-family:Plex;src:url(fonts/ibm-plex-sans-arabic-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap;unicode-range:U+0-FF,U+2000-206F,U+2190-2193}
+@font-palette-values --p1{font-family:TayyaPaper;base-palette:1}@font-palette-values --p2{font-family:TayyaPaper;base-palette:2}@font-palette-values --p3{font-family:TayyaPaper;base-palette:3}@font-palette-values --p4{font-family:TayyaPaper;base-palette:4}@font-palette-values --p5{font-family:TayyaPaper;base-palette:5}@font-palette-values --p6{font-family:TayyaPaper;base-palette:6}
+:root{color-scheme:light;--red:#f2411f;--blue:#1d3fee;--ink:#17171c;--grey:#ececea;--line:#d4d4d1;--g:clamp(16px,4vw,56px)}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.75 Plex,"Noto Sans Arabic",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Tayya,Plex,sans-serif;font-weight:700;line-height:1.25;margin:0;text-wrap:balance}h2{font-size:clamp(34px,5.4vw,60px)}
+p{margin:0;max-width:62ch;text-wrap:pretty}section{padding:clamp(56px,8vw,112px) var(--g);position:relative}.w{max-width:1240px;margin-inline:auto}
+.top{display:grid;gap:12px;margin-bottom:clamp(24px,4vw,48px)}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer}
+.b{min-height:46px;padding:0 20px;border:1.5px solid currentColor;background:none;font-family:Tayya,Plex;font-weight:600;font-size:17px;border-radius:0;clip-path:polygon(0 0,100% 0,100% 100%,12px 100%,0 calc(100% - 12px))}
+.b:not(.f):not([aria-pressed=true]){background:linear-gradient(to top right,transparent calc(50% - 1px),currentColor calc(50% - 1px) calc(50% + 1px),transparent calc(50% + 1px)) left bottom/12px 12px no-repeat}
+.b.f{background:var(--ink);color:#fff;border-color:var(--ink)}.b[aria-pressed=true]{background:var(--ink);color:#fff;border-color:var(--ink)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:44px;background:none;margin:0;direction:ltr}
+input[type=range]::-webkit-slider-runnable-track{height:2px;background:currentColor}input[type=range]::-moz-range-track{height:2px;background:currentColor}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;margin-top:-11px;background:var(--red);border:0;clip-path:polygon(0 34%,34% 0,100% 0,100% 100%,0 100%)}input[type=range]::-moz-range-thumb{width:24px;height:24px;background:var(--red);border:0;border-radius:0;clip-path:polygon(0 34%,34% 0,100% 0,100% 100%,0 100%)}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}canvas{display:block;width:100%}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{background:var(--red);color:#fff;padding:0;min-height:min(100svh,940px);display:grid;grid-template-rows:auto 1fr auto}
+.nav{display:flex;gap:4px 22px;flex-wrap:wrap;align-items:center;justify-content:space-between;padding:14px var(--g)}.nav a{color:inherit;text-decoration:none;display:inline-flex;align-items:center;min-height:44px}.nav a:hover{text-decoration:underline;text-underline-offset:6px}
+.nav .m{font:800 26px/1 Tayya}.nav nav{display:flex;gap:0 20px;flex-wrap:wrap}
+#fold{position:absolute;inset:0;height:100%;cursor:pointer;touch-action:pan-y}.nav,.say{position:relative;pointer-events:none}.nav a,.say form{pointer-events:auto}.gap{min-height:300px}
+.say{display:grid;grid-template-columns:1.1fr 1fr;gap:24px 56px;align-items:end;padding:8px var(--g) clamp(24px,4vw,44px)}.say h1{font-size:clamp(34px,5vw,52px);line-height:1.2}.say p{margin-top:8px;font-size:17px}
+.typ{display:flex;gap:0;background:#fff;color:var(--ink)}.typ input{flex:1;border:0;background:none;height:60px;padding:0 18px;font:600 24px Tayya,Plex;outline-offset:-3px}.typ button{border:0;background:var(--ink);color:#fff;font:600 19px Tayya,Plex;padding:0 24px;min-width:104px}
+@media(max-width:820px){.say{grid-template-columns:1fr}.nav nav{display:none}}
+</style>
+<section class="hero" id="top">
+  <header class="nav"><a class="m" href="#top">طيّة</a><nav aria-label="أقسام الصفحة"><a href="#letter">الحرف</a><a href="#try">جرّب</a><a href="#plan">اطوِ اسمك</a><a href="#paper">الورق</a><a href="#naqsh">النقش</a><a href="#glyphs">المحارف</a><a href="#files">اطلب الخط</a><a href="/work/tayya">قصة المشروع</a></nav></header>
+  <div class="gap" id="gap"><canvas id="fold" role="img" aria-label="كلمة طيّة تنطوي من أشرطة ورق"></canvas></div>
+  <div class="say"><div><h1>طيّة، خطٌّ يُطوى</h1><p>عائلة خطوط عربية ولاتينية، كل حرف فيها شريط ورق واحد، وكل زاوية ثنية حقيقية يمكنك أن تطويها بيدك.</p></div>
+  <form class="typ" id="wf"><input id="word" value="طيّة" maxlength="18" aria-label="اكتب كلمة" autocomplete="off" enterkeyhint="go"><button>اطوِها</button></form></div>
+</section>
+
+<style>
+.let{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:32px 64px;align-items:center}.let canvas{height:clamp(340px,46vw,560px);background:var(--grey)}
+.tabs{display:grid;grid-template-columns:repeat(8,1fr);gap:6px;margin:20px 0 8px}.tabs button{height:58px;border:1.5px solid var(--line);background:#fff;font:700 28px/1 Tayya;padding:0 0 6px}.tabs button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);border-top:2px solid var(--ink);margin-top:20px}.facts div{padding:10px 0}.facts b{display:block;font:700 34px/1.3 Tayya}.facts span{font-size:14px}
+@media(max-width:820px){.let{grid-template-columns:1fr}}
+</style>
+<section id="letter"><div class="w let">
+  <div><h2>الحرف شريط، والزاوية ثنية</h2><p style="margin-top:12px">اسحب المؤشر لتفتح الحرف حتى يعود شريطًا مستقيمًا، ثم اطوِه من جديد. الخط الأبيض الرفيع عند كل زاوية هو مكان الثنية.</p>
+  <div class="tabs" id="lt" role="group" aria-label="اختر حرفًا"></div>
+  <label for="lp" style="font-weight:600">مقدار الطيّ</label><input id="lp" type="range" min="0" max="1000" value="620">
+  <div class="facts"><div><b id="f1"></b><span>عدد الأشرطة</span></div><div><b id="f2"></b><span>عدد الثنيات</span></div><div><b id="f3"></b><span>طول الورق بعرض شريط ٢٠ مم</span></div></div></div>
+  <canvas id="lc" role="img" aria-label="حرف ينفتح وينطوي"></canvas>
+</div></section>
+
+<style>
+#try{background:var(--ink);color:#fff;padding-inline:0}#try .w,#try .top{padding-inline:var(--g);max-width:calc(1240px + 2*var(--g));margin-inline:auto}
+#ed{outline:0;padding:.1em var(--g) .35em;font-family:Tayya;line-height:1.5;overflow-wrap:break-word;min-height:1.6em;caret-color:var(--red);text-align:start}
+.ctl{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px 32px;margin-top:24px}.ctl label{display:flex;justify-content:space-between;font-size:15px}.ctl output{font-variant-numeric:tabular-nums}
+.ctl input{accent-color:var(--red)}#try .b[aria-pressed=true]{background:#fff;color:var(--ink);border-color:#fff}
+@media(max-width:900px){.ctl{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section id="try"><div class="top"><h2>اكتب وجرّب</h2><p>ملف واحد متغيّر بأربعة محاور: الوزن، والكشيدة التي تمدّ الوصلات، والطيّ الذي يقصّ الزوايا، والثنية التي تفتح الشقوق بين الأوجه.</p></div>
+  <div id="ed" contenteditable="plaintext-only" role="textbox" aria-multiline="true" aria-label="نص التجربة" spellcheck="false">كل ورقة تنتظر يدًا تطويها</div>
+  <div class="w"><div class="ctl" id="ax"></div>
+  <div class="row" style="margin-top:18px"><button class="b" id="s1" aria-pressed="false">نقاط معيّنة</button><button class="b" id="s2" aria-pressed="false">ميم نازلة وياء راجعة</button><button class="b" id="pl">حرّك المحاور</button><button class="b" id="nx">نص آخر</button></div></div>
+</section>
+
+<style>
+.wt{border-top:2px solid var(--ink)}.wt li{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:16px;border-bottom:1px solid var(--line);padding:.1em 0 .25em;font-family:Tayya;font-size:clamp(34px,7.4vw,92px);line-height:1.36}.wt li span:last-child{font:400 15px/1.5 Plex;text-align:end}.wt ul,ul.wt{list-style:none;margin:0;padding:0}
+</style>
+<section id="weights"><div class="w"><div class="top"><h2>تسعة أوزان، من الحرير إلى اللوح</h2><p>سُمّيت الأوزان على سماكات الورق كما تُطلب من المطبعة.</p></div><ul class="wt" id="wl"></ul></div></section>
+
+<style>
+#plan{background:var(--blue);color:#fff}.pl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:32px 56px;align-items:start}#plan .typ{margin:20px 0}#ps{background:#1533cc;padding:18px;overflow:auto;max-height:600px}#ps svg{display:block;width:100%;height:auto}
+#pc{height:clamp(170px,22vw,270px);margin-bottom:14px}#plan ol{list-style:arabic-indic;margin:18px 0 0;padding-inline-start:22px}#plan li{margin-bottom:6px}#plan input[type=range]::-webkit-slider-thumb{background:#fff}#plan input[type=range]::-moz-range-thumb{background:#fff}#plan .b.f{background:#fff;color:var(--blue);border-color:#fff}
+.key{display:flex;flex-wrap:wrap;gap:6px 22px;font-size:14px;margin-top:12px}.key i{display:inline-block;width:34px;border-top:2px solid #fff;vertical-align:middle;margin-inline-end:8px}
+@media(max-width:820px){.pl{grid-template-columns:1fr}}
+</style>
+<section id="plan"><div class="w pl"><div><h2>اطوِ اسمك بيدك</h2><p style="margin-top:12px">اكتب اسمًا فيتحوّل إلى أشرطة بمقاسها الحقيقي، عليها خطوط القصّ والثني. نزّل الملف واطبعه، ثم قصّ واطوِ بالترتيب.</p>
+  <form class="typ" id="pf"><input id="pw" value="أحمد" maxlength="14" aria-label="الاسم" autocomplete="off"><button>ارسم</button></form>
+  <label for="mm" style="display:flex;justify-content:space-between"><span>عرض الشريط</span><output id="mo"></output></label><input id="mm" type="range" min="8" max="40" value="16">
+  <div class="row"><button class="b f" id="dl">نزّل SVG للطباعة</button><button class="b" id="pp" aria-pressed="true">ورق A3</button><button class="b" id="p4" aria-pressed="false">ورق A4</button></div>
+  <ol><li>قصّ كل شريط على الخط المتصل.</li><li>اثنِ من أول الشريط إلى آخره، وكل جزء جديد فوق الذي قبله.</li><li>ضع الشريط الطويل أولًا، ثم أدخل الأشرطة القصيرة تحته.</li></ol></div>
+  <div><canvas id="pc" role="img" aria-label="الاسم مطويًّا"></canvas><div id="ps" role="img" aria-label="مخطط الأشرطة"></div><div class="key"><span><i></i>قصّ</span><span><i style="border-top-style:dashed"></i>ثنية إلى الأمام</span><span><i style="border-top-style:dotted"></i>ثنية إلى الخلف</span></div><p id="pi" style="margin-top:10px;font-weight:600"></p></div>
+</div></section>
+
+<style>
+#paper{transition:background .4s,color .4s;padding-inline:0;overflow:clip}#paper .w{padding-inline:var(--g);max-width:calc(1240px + 2*var(--g))}.pt{font-family:TayyaPaper,Tayya;font-size:clamp(64px,15.5vw,250px);line-height:1.5;text-align:center;white-space:nowrap}.sw{display:flex;flex-wrap:wrap;gap:10px}
+.sw button{display:grid;grid-template-columns:34px 1fr;gap:10px;align-items:center;border:1.5px solid currentColor;background:none;min-height:48px;padding:0 0 0 14px;font-weight:600}.sw i{height:45px;display:block}.sw button[aria-pressed=true]{outline:3px solid currentColor;outline-offset:2px}
+</style>
+<section id="paper"><div class="w top" style="margin-inline:auto"><h2>وجه الورقة وقفاها</h2><p>نسخة ملوّنة تُكتب كأي خط: لكل شريط وجه مطبوع وقفا، وظلّ عند كل ثنية. سبع لوحات ألوان محفوظة داخل الملف نفسه.</p></div><div class="pt" id="pt">هدية العيد</div><div class="w sw" id="sw" role="group" aria-label="لوحات الألوان"></div></section>
+
+<style>
+#naqsh{padding:0;background:var(--grey)}#nc{height:clamp(380px,62vh,680px);display:block;width:100%}.nb{padding:28px var(--g) 40px;background:#fff}.nb .w{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px 56px;align-items:end}.nb .c2{display:grid;grid-template-columns:1fr 1fr;gap:0 28px}@media(max-width:820px){.nb .w{grid-template-columns:1fr}}
+</style>
+<section id="naqsh"><canvas id="nc" role="img" aria-label="نقش من أشرطة متشابكة"></canvas><div class="nb"><div class="w"><div><h2>نقشٌ لا ينقطع</h2><p style="margin-top:10px">قطع زخرفية من الشريط نفسه، تلتقي أطرافها دائمًا مهما كان ترتيبها. وهي خط أيضًا: اكتب بها إطارًا أو نسيجًا كاملًا.</p></div>
+<div><div class="c2"><div><label for="nd">كثافة الثنيات</label><input id="nd" type="range" min="0" max="100" value="64"></div><div><label for="nz">حجم الخلية</label><input id="nz" type="range" min="26" max="120" value="58"></div></div>
+<div class="row"><button class="b f" id="nn">نقش جديد</button><button class="b" id="nm" aria-pressed="true">تماثل</button><button class="b" id="np">لون آخر</button><button class="b" id="ns">نزّل SVG</button></div></div></div></div></section>
+
+<style>
+.gl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.7fr);gap:32px 48px;align-items:start}.big{position:sticky;top:16px;background:var(--grey)}.big canvas{height:clamp(300px,34vw,430px)}.big div{padding:12px 18px 18px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 18px}.big b{font:600 30px/1.4 Tayya}
+.gr{display:grid;grid-template-columns:repeat(auto-fill,minmax(62px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:16px}.gr button{border:0;background:#fff;height:78px;font:500 31px/1 Tayya;padding:0 0 8px}.gr button:hover{background:var(--grey)}.gr button[aria-pressed=true]{background:var(--red);color:#fff}
+@media(max-width:820px){.gl{grid-template-columns:1fr}.big{position:static}}
+</style>
+<section id="glyphs"><div class="w"><div class="top"><h2>كل المحارف</h2><p id="gn"></p></div><div class="gl"><div class="big"><canvas id="gc" role="img" aria-label="المحرف المختار"></canvas><div><b id="gf"></b><span id="gu" dir="ltr"></span></div></div><div><div class="row" id="gt" role="group" aria-label="المجموعة"></div><div class="gr" id="gg"></div></div></div></div></section>
+
+<style>
+#feat{background:var(--grey)}.fe{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 64px}.fe>div{border-top:2px solid var(--ink);padding:14px 0 34px}.fe .x{padding-inline:10px;margin-inline:-10px;font:700 clamp(40px,6vw,74px)/1.6 Tayya;white-space:nowrap;overflow:hidden}.fe h3{font:600 17px/1.7 Plex}.fe p{font-size:15px}@media(max-width:820px){.fe{grid-template-columns:1fr}}
+#kx{font-variation-settings:"KSHD" 0}@keyframes ks{0%,12%{font-variation-settings:"KSHD" 0}50%,62%{font-variation-settings:"KSHD" 100}100%{font-variation-settings:"KSHD" 0}}#kx{animation:ks 6s ease-in-out infinite}
+</style>
+<section id="feat"><div class="w"><div class="top"><h2>تفاصيل تُسهّل العمل</h2></div><div class="fe">
+<div><div class="x" id="kx">سلام</div><h3>كشيدة متغيّرة</h3><p>تمتدّ الوصلة بمحور داخل الخط، فتملأ السطر دون أن تتغيّر سماكة الحرف.</p></div>
+<div><div class="x">لا لأ لإ لآ</div><h3>لام ألف من شريط واحد</h3><p>ثنيتان فقط، ويتقاطع طرفا الشريط كما يتقاطعان في الورق.</p></div>
+<div><div class="x" style="font-feature-settings:'ss01'">تثبيت شقيق</div><h3>نقاط معيّنة</h3><p>المجموعة الأسلوبية <bdi>ss01</bdi> تبدّل المربع المثنيّ بالمعيّن الكوفي.</p></div>
+<div><div class="x" style="font-feature-settings:'ss02'">محمد علي</div><h3>ميم نازلة وياء راجعة</h3><p>المجموعة <bdi>ss02</bdi> تعيد الشكل النسخيّ القديم للحرفين.</p></div>
+<div><div class="x">كِتَابٌ مُدَرِّسٌ</div><h3>تشكيل كامل</h3><p>الحركات والشدّة والتنوين والمدّة مثبّتة على كل حرف، وتتراكب فوق بعضها.</p></div>
+<div><div class="x"><bdi>&#x20C1; ١٢٥</bdi> <bdi>€79</bdi></div><h3>عملات وأرقام</h3><p>أرقام عربية وفارسية ولاتينية، ومعها رمز الريال السعودي الجديد في ترميزه الرسمي <bdi>U+20C1</bdi>.</p></div>
+<div><div class="x" style="font-weight:600">پژمان گۆڤار</div><h3>لغات الحرف العربي</h3><p>العربية والفارسية والكردية السورانية، وحروف الأردية الأساسية.</p></div>
+<div><div class="x" style="font-weight:600" dir="ltr">Çağdaş façade</div><h3>لاتيني بالمنطق نفسه</h3><p>لغات أوروبا الغربية والتركية، بارتفاع يجاور العربي دون تصغير أو تكبير.</p></div>
+</div></div></section>
+
+<style>
+#film h2{margin-bottom:clamp(20px,3vw,40px)}#film video{display:block;width:100%;height:auto;background:var(--red)}
+#use{background:var(--ink);color:#fff;padding-inline:0}#use .top{padding-inline:var(--g);max-width:calc(1240px + 2*var(--g));margin-inline:auto}.po{display:flex;gap:24px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px var(--g) 20px;scroll-padding-inline:var(--g)}.po figure{margin:0;flex:0 0 min(72vw,400px);scroll-snap-align:start}.po img{width:100%;height:auto;display:block;aspect-ratio:5/7;background:#333}.po figcaption{font-size:15px;margin-top:10px}
+</style>
+<section id="film"><h2 class="w">نصف دقيقة من الطيّ</h2><video id="fv" class="w" controls playsinline preload="none" poster="film.jpg" width="1280" height="720"><source src="../img/tayya.mp4" type="video/mp4"></video></section>
+<section id="use"><div class="top"><h2>على الورق</h2><div class="row"><button class="b" id="po1" aria-label="السابق">السابق</button><button class="b" id="po2" aria-label="التالي">التالي</button></div></div><div class="po" id="po" tabindex="0" aria-label="ملصقات"></div></section>
+
+<style>
+#files{background:var(--red);color:#fff}.fl{border-top:2px solid #fff;margin:0;padding:0;list-style:none}.fl li{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1.6fr) auto;gap:4px 24px;align-items:center;border-bottom:1px solid rgba(255,255,255,.5);padding:14px 0}.fl b{font:700 24px/1.4 Tayya}.fl .b{min-width:92px}footer{margin-top:40px;display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between}footer a{color:inherit}@media(max-width:700px){.fl li{grid-template-columns:1fr auto}.fl li span{grid-row:2;grid-column:1/-1}}
+</style>
+<section id="files"><div class="w"><div class="top"><h2>تريد الخط في مشروعك؟</h2><p>تسعة أوزان، وملف متغيّر، ونسخة ملوّنة، وخط زخارف. اكتب لي أين ستستعمله وأرسل لك التفاصيل.</p></div>
+<div class="row"><a class="b f" style="display:inline-flex;align-items:center;text-decoration:none" href="https://wa.me/966598642300?text=%D9%85%D8%B1%D8%AD%D8%A8%D8%A7%D9%8B%20%D8%A3%D8%AD%D9%85%D8%AF%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D8%B3%D8%AA%D8%B9%D9%85%D8%A7%D9%84%20%D8%AE%D8%B7%20%D8%B7%D9%8A%D9%91%D8%A9%20%D9%81%D9%8A%20%D9%85%D8%B4%D8%B1%D9%88%D8%B9." target="_blank" rel="noopener">راسلني على واتساب</a></div>
+<ul id="fl" hidden></ul><p id="fs" hidden></p><button id="zip" hidden></button><span id="zs" hidden></span>
+<footer><span>تصميم أحمد صطوف، <a href="/">ahmads.art</a></span><span>الإصدار ١٫٠، ديسمبر ٢٠٢٦</span></footer></div></section>
+
+<script src="tayya-data.js"></script>
+<script src="tayya-core.js"></script>
+<script>window.TAYYA_META={"glyphs": 535};window.TAYYA_POSTERS=[["p1", "طيّة"], ["p2", "لا"], ["p3", "مستقيم"], ["p4", "ثمانية وعشرون"], ["p5", "نسيج"], ["p6", "علبة"], ["p7", "٢٠٢٧"], ["p8", "طيّ / fold"]];</script>
+<script src="site.js"></script>
+</body>
+</html>
