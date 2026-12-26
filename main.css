@@ -152,6 +152,7 @@ dl .slot{outline:2px dashed #000;outline-offset:-2px;padding-inline:10px;margin-
   .dec li,.dec li:nth-child(even){grid-template-columns:1fr}.dec li:nth-child(even) .t{order:0}
   .face{max-width:320px}
 }
+@media (min-width:761px) and (max-width:1100px){.hero-t{display:block}.acts{margin-top:16px}} /* the intro keeps a readable width */
 @media (max-width:1100px){ /* fingers: the row is swiped */
   .shelf{overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:calc(var(--g)*-1);padding-inline:var(--g);scroll-padding-inline:var(--g);scrollbar-width:none}.shelf::-webkit-scrollbar{display:none}
   .shelf li,.shelf li.open{flex:0 0 min(76vw,360px);scroll-snap-align:start}.shelf a,.shelf .slot>div{grid-template-rows:min(76vw,360px,46svh) auto}
