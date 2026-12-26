@@ -234,3 +234,10 @@ html:has(#leaf){overflow-x:clip}
 [dir=rtl] :is(.say,.how,.built,.about) h2{line-height:1.06}
 .top-end>*,.top nav a{white-space:nowrap}
 @media (max-width:1100px){[dir=ltr] .top nav{display:none}}
+/* the last two sections are headings and short points only */
+.brief{display:grid;grid-template-columns:minmax(260px,.46fr) 1fr!important;gap:clamp(24px,4.6vw,84px);align-items:baseline;padding-block:clamp(48px,6vw,96px)}
+.about.brief{padding-top:0}.brief h2{margin:0}
+.brief li{font:700 clamp(27px,2.7vw,42px)/1.25 var(--big);padding:15px 0;border-top:2px solid var(--ink)}
+.how.brief ol{display:block;margin:0}.how.brief li{display:flex;gap:.7em}.how.brief li::before{content:counter(n);min-width:.7em}
+.about.brief .ln{margin-top:16px}.brief .face{grid-column:1/-1;max-width:260px}
+@media (max-width:760px){.brief{grid-template-columns:1fr!important;gap:18px}.brief li{padding:12px 0}}
