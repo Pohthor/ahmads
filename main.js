@@ -58,6 +58,9 @@ $('#sites')?.addEventListener('click', (e) => { if (e.target.closest('a')) $('#s
 const near = new IntersectionObserver((L) => L.forEach((e) => { if (e.isIntersecting) { e.target.poster = e.target.dataset.poster + (innerWidth * devicePixelRatio < 1100 ? '-m' : '') + '.webp'; near.unobserve(e.target); } }), { rootMargin: '700px' });
 $$('video[data-poster]').forEach((v) => near.observe(v));
 
+// a film waits behind one button; its controls come when it plays, and only one plays at a time
+document.querySelectorAll('.mv').forEach((f) => { const v = f.querySelector('video'), p = f.querySelector('.pb'); v.controls = false; p.hidden = false; const go = () => { if (p.hidden) return; p.hidden = true; v.controls = true; v.play().catch(() => {}); v.focus({ preventScroll: true }); }; p.addEventListener('click', go); v.addEventListener('click', go); v.addEventListener('play', () => { p.hidden = true; v.controls = true; document.querySelectorAll('.mv video').forEach((o) => o !== v && o.pause()); }); });
+
 // old addresses of the earlier site still land on the right part
 const moved = { '#projects': 'works', '#contact': 'ask', '#card-studio': 'apps' }[location.hash];
 if (moved) document.getElementById(moved)?.scrollIntoView();
