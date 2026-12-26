@@ -232,3 +232,5 @@ html:has(#leaf){overflow-x:clip}
 @media (max-width:1000px){.cmp-in,[dir=ltr] .cmp-in{border-radius:0}[dir=ltr] .cmp figcaption{padding-inline:var(--g)}}
 @media (max-width:760px){.lang{padding:9px 7px}.lang span:first-child{display:none}.lang span+span{display:inline}[dir=ltr] .cap{height:auto}.hero h1 span{display:block}[dir=ltr] .hero h1{font-size:clamp(44px,14.6vw,78px);white-space:normal;line-height:.92}}
 [dir=rtl] :is(.say,.how,.built,.about) h2{line-height:1.06}
+.top-end>*,.top nav a{white-space:nowrap}
+@media (max-width:1100px){[dir=ltr] .top nav{display:none}}
