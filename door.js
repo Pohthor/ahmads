@@ -60,7 +60,7 @@ function wake() {
   if (frame) return;
   for (const i of $$('img[data-src],source[data-srcset]', world)) { if (i.dataset.srcset) i.srcset = i.dataset.srcset; else i.src = i.dataset.src; }
   frame = document.createElement('iframe');
-  frame.src = push.getAttribute('href'); frame.title = 'الألعاب'; frame.tabIndex = -1; frame.allow = 'autoplay; fullscreen';
+  frame.src = push.getAttribute('href'); frame.title = root.lang === 'en' ? 'The games' : 'الألعاب'; frame.tabIndex = -1; frame.allow = 'autoplay; fullscreen';
   $('.stage', world).append(frame);
   setTimeout(() => { if (!ready) world.classList.add('late'); }, 9000); // they did not come: offer them as a page of their own
 }

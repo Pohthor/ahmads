@@ -218,3 +218,16 @@ html:has(#leaf){overflow-x:clip}
 .enter{display:inline-block;margin-top:18px;background:#fff;color:#000;font:700 25px/1 var(--big);padding:14px 26px 16px;border-radius:5px}
 @media (max-width:760px){.set .push{width:50px;height:104px;left:-25px;bottom:calc(50vh - 52px);font-size:22px}.opened:not(.busy) #back{top:8px;padding:0 13px 3px 12px;font-size:21px}}
 @media print{#world,#way,.push{display:none!important}}
+
+/* ---------- the other language ---------- */
+.lang{font-size:15.5px;text-decoration:none;padding:9px 10px;border-radius:6px;line-height:1.85}.lang:hover{background:var(--soft)}.lang span+span{display:none}
+[dir=ltr] .hero h1{font-size:min(calc((100vw - 2*var(--g) - 18px)/var(--w)),11.4svh);line-height:.94;letter-spacing:-.012em;padding-bottom:.06em}
+[dir=ltr] :is(h2,h3,.case h1){letter-spacing:-.01em}
+[dir=ltr] .ask select{background-position:right .1em center}
+[dir=ltr] .cmp figcaption{padding:10px var(--g) 0 0}[dir=ltr] .cmp figcaption span{direction:ltr}
+.cmp-in{border-radius:0 4px 4px 0}[dir=ltr] .cmp-in{border-radius:4px 0 0 4px}
+[dir=ltr] .cap{height:114px}[dir=ltr] .hero-t p{max-width:43em}
+[dir=ltr] .case h1{font-size:clamp(64px,12.4vw,204px)}
+@media (max-width:1000px){.cmp-in,[dir=ltr] .cmp-in{border-radius:0}[dir=ltr] .cmp figcaption{padding-inline:var(--g)}}
+@media (max-width:760px){.lang{padding:9px 7px}.lang span:first-child{display:none}.lang span+span{display:inline}[dir=ltr] .cap{height:auto}.hero h1 span{display:block}[dir=ltr] .hero h1{font-size:clamp(44px,14.6vw,78px);white-space:normal;line-height:.92}}
+[dir=rtl] :is(.say,.how,.built,.about) h2{line-height:1.06}

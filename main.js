@@ -1,6 +1,7 @@
 // clean address: a link kept from before loses the name of its file
 if (location.hostname === 'ahmads.art') { const p = location.pathname.replace(/index\.html$/, '').replace(/\.html$/, ''); if (p !== location.pathname) history.replaceState(history.state, '', p + location.search + location.hash); }
 // the row of works opens under the mouse or the keyboard; on a phone it is simply swiped
+const EN = document.documentElement.lang === 'en';
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const row = $$('.shelf li:not(.slot)');
 const open = (li) => row.forEach((o) => o.classList.toggle('open', o === li));
@@ -12,9 +13,9 @@ for (const f of $$('.cmp')) $('input', f).addEventListener('input', (e) => f.sty
 // the sentence becomes the message
 const form = $('#msg');
 if (form) {
-  const text = () => { const d = new FormData(form); return `مرحباً أحمد، عندي ${d.get('p')} وأحتاج إلى ${d.get('n')} خلال ${d.get('t')}.`; };
+  const text = () => { const d = new FormData(form); return EN ? `Hi Ahmad, I have ${d.get('p')} and I need ${d.get('n')} ${d.get('t')}.` : `مرحباً أحمد، عندي ${d.get('p')} وأحتاج إلى ${d.get('n')} خلال ${d.get('t')}.`; };
   form.addEventListener('submit', (e) => { e.preventDefault(); window.open('https://wa.me/966598642300?text=' + encodeURIComponent(text()), '_blank', 'noopener'); });
-  const mail = $('#mail'), set = () => { mail.href = 'mailto:ahdsya4@gmail.com?subject=' + encodeURIComponent('مشروع جديد') + '&body=' + encodeURIComponent(text()); };
+  const mail = $('#mail'), set = () => { mail.href = 'mailto:ahdsya4@gmail.com?subject=' + encodeURIComponent(EN ? 'New project' : 'مشروع جديد') + '&body=' + encodeURIComponent(text()); };
   form.addEventListener('change', set); set();
 }
 
